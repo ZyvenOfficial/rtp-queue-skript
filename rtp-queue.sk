@@ -1,5 +1,3 @@
-# MADE BY NOLAN (discord.gg/mcdevs)
-
 command /rtpqueue:
 	trigger:
 		if {rtpqueue::looking::searching::%player%} is not set:
